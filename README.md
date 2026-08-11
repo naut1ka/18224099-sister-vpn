@@ -4,7 +4,7 @@ Implementasi sederhana **Layer 3 Virtual Private Network (VPN)** point-to-point 
 
 Aplikasi menangkap paket IP melalui Linux **TUN interface**, mengenkripsi paket menggunakan **AES-256-GCM**, kemudian mengirimkannya melalui **UDP** pada jaringan yang tidak dipercaya. Pada endpoint tujuan, paket UDP didekripsi dan diverifikasi sebelum dikembalikan ke TUN interface sebagai traffic IP biasa.
 
-> Project ini dibuat untuk memenuhi tugas seleksi lab sister bagian B tahap 2, Aku cinta VPN!, yaitu implementasi Layer 3 VPN dengan UDP dan kriptografi, tanpa menggunakan library VPN atau packet crafting yang sudah jadi.
+> Project ini dibuat untuk memenuhi tugas seleksi lab sister bagian B tahap 2, "Aku cinta VPN!", yaitu implementasi Layer 3 VPN dengan UDP dan kriptografi, tanpa menggunakan library VPN atau packet crafting yang sudah jadi.
 
 ---
 
@@ -529,13 +529,14 @@ Pengamatan ini dapat digunakan untuk melihat bahwa traffic yang melewati jaringa
 
 ```text
 simple-vpn/
-├── lvpn.c
-├── vpn_packet.h
-├── vpn_crypto.c
-├── vpn_crypto.h
 ├── Makefile
 ├── README.md
-└── .gitignore
+├── .gitignore
+└── src/
+    ├── lvpn.c
+    ├── vpn_packet.h
+    ├── vpn_crypto.c
+    └── vpn_crypto.h
 ```
 
 ### Penjelasan File
